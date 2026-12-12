@@ -1,0 +1,14 @@
+let  myName = 'Charu';
+let  count = 10;
+let  isActive = false;
+let  phoneNumber;
+let  address = null;
+let  distance = 9999999999999999n;
+let student = {rollNo: 1, fName: 'Charu', lName: 'Kapoor'};
+console.log(myName);
+console.log(count);
+console.log(isActive);
+console.log(phoneNumber);
+console.log(address);
+console.log(distance);
+console.log(student);

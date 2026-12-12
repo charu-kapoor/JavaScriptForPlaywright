@@ -1,0 +1,14 @@
+let num1 = 25;
+console.log(num1 + ' is of type ' + typeof num1);
+let language = "JavaScript";
+console.log('\''+language + '\'' + ' is of type ' + typeof language);
+let isNew = true;
+console.log(isNew + ' is of type ' + typeof isNew);
+let age;
+console.log(age + ' is of type ' + typeof age);
+let var1 = null;
+console.log(var1 + ' is of type ' + typeof var1);
+let decimalvalue = 123.45;
+console.log(decimalvalue + ' is of type ' + typeof decimalvalue);
+let bigvalue = 12345678901234567890n;
+console.log(bigvalue + ' is of type ' + typeof bigvalue);

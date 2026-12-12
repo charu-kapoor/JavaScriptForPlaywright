@@ -1,0 +1,2 @@
+let student = {name: undefined, age: undefined, percentage: undefined, hasCompleted: undefined, grade: undefined};
+

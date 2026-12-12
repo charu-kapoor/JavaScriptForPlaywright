@@ -1,0 +1,6 @@
+let userName;
+let userEmail = null;
+console.log(userName);
+console.log(typeof userName);
+console.log(userEmail);
+console.log(typeof userEmail);
